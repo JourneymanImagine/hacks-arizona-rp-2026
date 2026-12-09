@@ -1,0 +1,15 @@
+{
+  "build": "vrjb-dec5c3",
+  "stack": [
+    "ruby",
+    "java",
+    "csharp"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 922,
+  "rev": "84ns-e556"
+}
