@@ -1,0 +1,5 @@
+# notes-arizona-rp-2026 gems (build vrjb-dec5c3)
+source "https://rubygems.org"
+
+gem "rake"
+# 4xad-80c2
