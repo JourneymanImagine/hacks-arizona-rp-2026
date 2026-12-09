@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>notes-arizona-rp-2026</AssemblyName>
+  </PropertyGroup>
+</Project>
+# x449-aaaf
